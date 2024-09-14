@@ -2,7 +2,7 @@
 
 A draft to implement a proper Ribbon UI for FreeCAD, based on the work of [HakanSeven](https://github.com/HakanSeven12/Modern-UI) and the [PyQtRibbon library](https://github.com/haiiliin/pyqtribbon) that got slight modifications for this purpose.
 
-![Screenshots of FreeCAD with the Ribbon UI](Screenshot.png)
+![](https://github.com/APEbbers/FreeCAD-Ribbon/blob/main/Screenshot.png)
 
 This is not finished or intended for production use, but rather to look at where the limitations of this approach, implementing it as an external Python addon, lie.
 
