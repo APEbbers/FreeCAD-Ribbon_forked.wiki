@@ -10,5 +10,5 @@ Current developers are:
 * Geolta (https://github.com/geolta/FreeCAD-Ribbon)
 
 ## License
-GPL v3.0 (see [LICENSE](LICENSE))
+GPL v3.0 (see [LICENSE](License))
 
