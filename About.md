@@ -2,7 +2,7 @@
 
 An Ribbon UI for FreeCAD, based on the PyQtRibbon library (https://github.com/haiiliin/pyqtribbon) based on the work of HakanSeven (https://github.com/HakanSeven12/Modern-UI) for the Modern-UI workbench.  
 
-![](https://github.com/APEbbers/FreeCAD-Ribbon/blob/Develop/Resources/Images/Screenshot.svg)
+![](https://github.com/APEbbers/FreeCAD-Ribbon/blob/main/Resources/Images/Screenshot.png)
 
   
 Current developers are:
