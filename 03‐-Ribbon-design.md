@@ -29,3 +29,13 @@ The close button updates the "RibbonStructure.json" and closes the dialog.
 
 <ins>Help button</ins>  
 This button opens the home page of this wiki in your default browser.
+  
+### The quick access toolbar
+<img src="https://github.com/user-attachments/assets/50d5a520-10cb-4377-9a99-c485983e277d" height="500">
+
+<ins>Filter area</ins>
+The filter area can be used to shorten the list of commands. This can be helpful when searching for a command.  
+  
+<ins>Add commands to the quick access toolbar</ins>  
+On the left you will see all commands with an icon that are present in FreeCAD. You can select multiple commands and add them to the list on the rigth by clicking on the arrow pointing to the right. If you select a command on the list on the right and click on the arrow pointing to the left, you remove the command from the quick access toolbar.  
+You can sort the commands on the quick access toolbar by select a command and click on the arrows point up or down.
