@@ -1,4 +1,3 @@
-### The ribbon
 ![image](https://github.com/user-attachments/assets/391a90b0-d27c-4141-a12e-db05607805d1)
 
 The ribbon exists of the following sections:
