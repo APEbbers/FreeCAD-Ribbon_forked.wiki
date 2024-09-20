@@ -10,6 +10,9 @@ The ribbon exists of the following sections:
 <ins>The ribbon tab bar</ins>  
 The order of the ribbon tab bar is determined by the order of workbench as they are set in the FreeCAD preferences -> Workbenches.  
 
+<ins>The ribbon panes</ins>  
+Ribbon panels are based on the FreeCAD toolbars including custom toolbars created for specific workbenches.
+
 <ins>The application menu</ins>  
 <img src="https://github.com/user-attachments/assets/5f752e07-b83c-4dbb-bdd6-2b7f5f36a664" height="500">  
 
@@ -23,4 +26,21 @@ The menu "Customize..." consists of three buttons:
 * Ribbon Preferences -> Shows the ribbon preferences dialog
 * Scripts -> Submenu with scripts to help setup your personal ribbon design.
 * About FreeCAD Ribbon -> Opens the "About" page in this wiki.
+  
+<ins>The quick access toolbar</ins>  
+The quick access toolbar contains commands that are often used in every workbench. As default these commands are:
+- New document
+- Save document
+- Undo
+- Redo
+- Reload
+- Cut
+- Copy
+- Paste
+   
+<ins>The right toolbar</ins>   
+The right toolbar has the following buttons:
+- a collapse button to fold or unfold the ribbon
+- a Pin button to fix the ribbon or enable autohide.
+- The standard helpbutton from FreeCAD  
 
